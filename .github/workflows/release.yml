@@ -1,4 +1,4 @@
-name: Publish Windows installer release
+name: Publish installer release
 on:
   push:
     branches: [main]
@@ -16,10 +16,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if gh release view v1.0.0 >/dev/null 2>&1; then
-            gh release upload v1.0.0 installer/FalconGcodeMaker-download.exe --clobber
+            gh release upload v1.0.0 installer/FalconGcodeMaker-download.exe installer/FalconGcodeMaker.dmg --clobber
           else
-            gh release create v1.0.0 installer/FalconGcodeMaker-download.exe \
+            gh release create v1.0.0 installer/FalconGcodeMaker-download.exe installer/FalconGcodeMaker.dmg \
               --title "FalconGcodeMaker v1.0.0" \
-              --notes "FalconGcodeMaker for Windows. Download FalconGcodeMaker-download.exe below." \
+              --notes "FalconGcodeMaker for Windows (FalconGcodeMaker-download.exe) and macOS (FalconGcodeMaker.dmg)." \
               --latest
           fi

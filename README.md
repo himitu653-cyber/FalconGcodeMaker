@@ -2,9 +2,10 @@
 
 Website: https://falcongcodemaker.web.app
 
-## Download (Windows)
+## Download
 
-https://github.com/himitu653-cyber/FalconGcodeMaker/releases/latest/download/FalconGcodeMaker-download.exe
+- Windows: https://github.com/himitu653-cyber/FalconGcodeMaker/releases/latest/download/FalconGcodeMaker-download.exe
+- macOS: https://github.com/himitu653-cyber/FalconGcodeMaker/releases/latest/download/FalconGcodeMaker.dmg
 
-This repository only hosts the Windows installer release. New versions are published automatically
-by GitHub Actions when `installer/FalconGcodeMaker-download.exe` is updated.
+This repository only hosts the installer releases. New versions are published automatically
+by GitHub Actions when files in `installer/` are updated.
